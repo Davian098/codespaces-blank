@@ -1,0 +1,47 @@
+.up {
+  display: none;
+}
+.down {
+  display: none;
+}
+.mow {
+  display: none;
+}
+.arcade {
+  display: none;
+}
+
+p {
+  font-family: "Bitcount Grid Single", system-ui;
+}
+
+.pic {
+  width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+div {
+  background: white;
+  width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+button{
+  color: white;
+  background-color: #967969;
+  border: white;
+  border-width: none;
+  width: 300px;
+}
+
+body {
+  background: #F5F5DC;
+}
+
+
+h1 {
+   font-family: 'comic sans', cursive;
+}
+
